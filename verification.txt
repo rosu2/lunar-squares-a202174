@@ -1,0 +1,8 @@
+Colab output excerpt, 2026-12-13 JST
+'Moon.counts2002' depends on axioms: [propext, Classical.choice, Quot.sound, tested._native.native_decide.ax_1_1]
+'Moon.Packed.complete' depends on axioms: [propext, Classical.choice, Quot.sound, inside._native.native_decide.ax_1_1, tested._native.native_decide.ax_1_1]
++ lean -t0 --load-dynlib=./libEnd.so Smoke.lean
++ lean -s 65536 -t0 --load-dynlib=./libEnd.so -o Full.olean Full.lean
+'Moon.allMinima' depends on axioms: [propext, Classical.choice, Quot.sound, finiteCheck._native.native_decide.ax_1_1, inside._native.native_decide.ax_1_1, tested._native.native_decide.ax_1_1]
++ continue
+PASS 2002 minima
